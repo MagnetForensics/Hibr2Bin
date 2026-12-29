@@ -307,7 +307,7 @@ MemoryRangeTable::GetNextRangeTable(
             }
             break;
         default:
-            wprintf(L"  Error: Platform non defined.\n");
+            wprintf(L"  Error: Platform not defined.\n");
             break;
     }
 
@@ -860,7 +860,7 @@ MemoryBlock::GetInitialOffset(
 )
 {
     //
-    // Fixed offset don't work well with large hiberfil with Windows 8+.
+    // Fixed offsets don't work well with large hiberfil with Windows 8+.
     //
     if (GetContext()->IsWin8AndAbove())
     {

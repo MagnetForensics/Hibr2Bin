@@ -3,10 +3,10 @@ Get the compiled version as part of **Comae Toolkit**.
 # Hibr2Bin
 Comae Hibernation File Decompressor (SANDMAN project)
 
-Back in 2007 [1], after reversing Microsoft Windows Kernel Power Management functions and its compression algorithm.
+Back in 2007 [1], after reversing Microsoft Windows Kernel Power Management functions and its compression algorithm,
 I started an open source project called Enter SandMan that aimed at decompressing hibernation files on Windows and extracting information out of it via an interactive shell - 10 years later hibernation file based memory forensics became very popular in the Law Enforcement World and helped many investigators to solve many cases all over the World.
 
-SandMan initially started as an open-source project, but in 2008 a German company called X-Ways stole[2][3][4] my open source code without giving any proper due credits. As a results, I stopped open sourcing my projects.
+SandMan initially started as an open-source project, but in 2008 a German company called X-Ways stole[2][3][4] my open source code without giving any proper due credits. As a result, I stopped open sourcing my projects.
 
 2017 is now here, and I thought it would be a good way to start the year by open sourcing the current version of Hibr2Bin which also had been recently documented [5] by Joe T. Sylve, Vico Marziale, Golden G. Richard III.
 
@@ -27,12 +27,12 @@ SandMan initially started as an open-source project, but in 2008 a German compan
 Usage: Hibr2Bin [Options] /INPUT <FILENAME> /OUTPUT <FILENAME>
 
 Description:
-  Enables users to uncompress Windows hibernation file.
+  Enables users to uncompress a Windows hibernation file.
 
 Options:
   /PLATFORM, /P         Select platform (X64 or X86)
 
-  /MAJOR, /V            Select major version (e.g. 6 for NT 6.1
+  /MAJOR, /V            Select major version (e.g. 6 for NT 6.1)
 
   /MINOR, /M            Select minor version (e.g. 1 for NT 6.1)
 

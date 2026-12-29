@@ -7,7 +7,7 @@ Copyright (c) 2017 - 2018, Comae Technologies DMCC
 
 Module Name:
 
-    precom.h
+    precomp.h
 
 Abstract:
 

@@ -33,11 +33,11 @@ Help()
 {
     wprintf(L"Usage: Hibr2Bin [Options] /INPUT <FILENAME> /OUTPUT <FILENAME>\n\n");
     wprintf(L"Description:\n"
-            L"  Enables users to uncompress Windows hibernation file.\n\n");
+            L"  Enables users to uncompress a Windows hibernation file.\n\n");
 
     wprintf(L"Options:\n"
             L"  /PLATFORM, /P         Select platform (X64 or X86)\n"
-            L"  /MAJOR, /V            Select major version (e.g. 6 for NT 6.1\n"
+            L"  /MAJOR, /V            Select major version (e.g. 6 for NT 6.1)\n"
             L"  /MINOR, /M            Select minor version (e.g. 1 for NT 6.1)\n"
             L"  /OFFSET, /L           Data offset in hexadecimal (optional)\n"
             L"  /INPUT, /I            Input hiberfil.sys file.\n"
