@@ -174,7 +174,7 @@ typedef struct _PO_MEMORY_RANGE_TABLE32_NT62
 } PO_MEMORY_RANGE_TABLE32_NT62, *PPO_MEMORY_RANGE_TABLE32_NT62;
 
 #pragma pack(push) // push current alignment to stack
-#pragma pack(4) // set alignment to 1 byte boundary
+#pragma pack(4) // set alignment to 4 byte boundary
 typedef struct _PO_MEMORY_RANGE64_NT62
 {
     ULONG64 PageCount : 4;
